@@ -1,12 +1,13 @@
 spring:
   application:
     name: movie
-
-  datasource:
-    url: ${DB_URL}
-    username: ${DB_USER}
-    password: ${DB_PW}
   jpa:
     hibernate:
       ddl-auto: validate
     open-in-view: false
+
+jwt:
+  access-expiration: ${JWT_ACCESS_EXPIRATION:3600}
+
+app:
+  frontend-origin: ${FRONTEND_ORIGIN:http://localhost:5173}
